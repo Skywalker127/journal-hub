@@ -1,0 +1,32 @@
+<!DOCTYPE html>
+<html lang="zh">
+<head>
+<meta charset="utf-8">
+<meta name="viewport" content="width=device-width, initial-scale=1">
+<title>期刊导航 · 话题趋势</title>
+<link rel="stylesheet" href="style.css">
+</head>
+<body>
+<header>
+  <h1>四期刊导航 &amp; 话题趋势</h1>
+  <p class="sub" id="sub">加载中…</p>
+</header>
+
+<main>
+  <section id="cards" class="cards"></section>
+
+  <section id="detail" class="detail hidden">
+    <button id="back" class="back">← 返回四刊总览</button>
+    <div id="detail-body"></div>
+  </section>
+</main>
+
+<footer>
+  <p id="foot"></p>
+</footer>
+
+<!-- data.js defines window.DATA; produced by fetch_openalex.py wrapper -->
+<script src="data/data.js"></script>
+<script src="app.js"></script>
+</body>
+</html>
